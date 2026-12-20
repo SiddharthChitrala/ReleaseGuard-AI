@@ -9,7 +9,7 @@ The name contains “AI”, but this version is deterministic and uses rule-base
 ## Links
 
 - **Live app (Jira):** [KAN project](https://siddharthchitrala4.atlassian.net/jira/software/projects/KAN/apps/7128d96b-0452-4b9f-b61b-754ba7783ffb/a252197d-29e3-4d48-9961-d2cbc28f1b75?atlOrigin=eyJpIjoiZWRlMDQ5ZGVlYjUyNDdkMmIwZDFmMmNlZThlMGZmMjkiLCJwIjoiaiJ9) · [SAM1 project](https://siddharthchitrala4.atlassian.net/jira/software/projects/SAM1/apps/7128d96b-0452-4b9f-b61b-754ba7783ffb/a252197d-29e3-4d48-9961-d2cbc28f1b75?atlOrigin=eyJpIjoiYmVlZTZmNDZhMmMyNDlmNjg1OWQ2ZThiZDc3NDI2ZTMiLCJwIjoiaiJ9) — these open ReleaseGuard AI in the corresponding Jira projects. Users must be signed in to the Jira site and have access to each project.
-- **Demo video:** {{https://www.youtube.com/watch?v=5hgKiYoDhIc}}
+- **Demo video:** https://www.youtube.com/watch?v=5hgKiYoDhIc
 
 ## Why this project exists
 
@@ -227,4 +227,4 @@ MIT, as declared in `package.json`.
 
 ## Author
 
-{{Sai Siddharth Kumar Chitrala}}
+Sai Siddharth Kumar Chitrala
