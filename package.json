@@ -1,0 +1,43 @@
+{
+  "name": "releaseguard-ai",
+  "version": "1.2.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint \"src/**/*.{js,jsx}\" \"tests/**/*.js\"",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/resolvers/**/*.js",
+      "!src/resolvers/assets/**"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "statements": 80,
+        "lines": 80,
+        "functions": 80,
+        "branches": 70
+      }
+    }
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.1",
+    "@forge/bridge": "7.5.1",
+    "@forge/kvs": "^2.1.5",
+    "@forge/react": "12.6.2",
+    "@forge/resolver": "2.0.2",
+    "@pdf-lib/fontkit": "1.1.1",
+    "pdf-lib": "1.17.1",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@jest/globals": "^30.5.2",
+    "eslint": "^8.56.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "jest": "^30.5.2"
+  }
+}

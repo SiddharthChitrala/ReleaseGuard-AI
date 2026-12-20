@@ -1,0 +1,11 @@
+{
+  "sessionId": "9cf22a81-5a7e-4eb9-b573-042b8ddd1931",
+  "pid": 23136,
+  "status": "running",
+  "appId": "ari:cloud:ecosystem::app/7128d96b-0452-4b9f-b61b-754ba7783ffb",
+  "environment": "development",
+  "directory": "D:\\Projects\\ReleaseGuard-AI",
+  "startedAt": "2026-12-20T17:56:42.259Z",
+  "logFile": "D:\\Projects\\ReleaseGuard-AI\\.forge\\tunnel\\development.jsonl",
+  "localPort": 59746
+}
