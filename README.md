@@ -1,4 +1,4 @@
-![ReleaseGuard AI](docs/cover.png)
+![ReleaseGuard AI release-readiness overview](preview.jpg)
 
 ## Summary
 
@@ -8,8 +8,8 @@ The name contains “AI”, but this version is deterministic and uses rule-base
 
 ## Links
 
-- **Live app:** {{DEPLOYED_LINK}} — a Forge app runs inside a Jira site, so this link should open ReleaseGuard AI's page within a Jira project. You need to be logged in to that Jira site and have access to the app (or install it).
-- **Demo video:** {{VIDEO_LINK}}
+- **Live app (Jira):** [KAN project](https://siddharthchitrala4.atlassian.net/jira/software/projects/KAN/apps/7128d96b-0452-4b9f-b61b-754ba7783ffb/a252197d-29e3-4d48-9961-d2cbc28f1b75?atlOrigin=eyJpIjoiZWRlMDQ5ZGVlYjUyNDdkMmIwZDFmMmNlZThlMGZmMjkiLCJwIjoiaiJ9) · [SAM1 project](https://siddharthchitrala4.atlassian.net/jira/software/projects/SAM1/apps/7128d96b-0452-4b9f-b61b-754ba7783ffb/a252197d-29e3-4d48-9961-d2cbc28f1b75?atlOrigin=eyJpIjoiYmVlZTZmNDZhMmMyNDlmNjg1OWQ2ZThiZDc3NDI2ZTMiLCJwIjoiaiJ9) — these open ReleaseGuard AI in the corresponding Jira projects. Users must be signed in to the Jira site and have access to each project.
+- **Demo video:** {{https://www.youtube.com/watch?v=5hgKiYoDhIc}}
 
 ## Why this project exists
 
@@ -193,10 +193,27 @@ The configured global coverage thresholds are 80% for statements, lines and func
 
 ## Screenshots
 
-To be added:
+The following screenshots show the app in Jira, including its project overview, release analysis, dependency history and generated report.
 
-- `docs/screenshots/dashboard.png`
-- `docs/screenshots/report.png`
+### Jira project
+
+![ReleaseGuard AI in a Jira project](assets/03_jira_project.png)
+
+### Release readiness
+
+![Release readiness score and explanation](assets/04_release_readiness.png)
+
+### Issue risk assessment
+
+![Issue risk assessment and recommendations](assets/05_issue_risk.png)
+
+### Dependencies and history
+
+![Jira project activity and recent release history](assets/06_dependencies_history.png)
+
+### PDF report
+
+![Generated release report](assets/07_pdf_report.png)
 
 ## Roadmap
 
