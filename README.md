@@ -227,4 +227,4 @@ MIT, as declared in `package.json`.
 
 ## Author
 
-{{YOUR_NAME}}
+{{Sai Siddharth Kumar Chitrala}}
