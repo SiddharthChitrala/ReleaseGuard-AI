@@ -87,7 +87,7 @@ If there are no issues, the score is `null` and the status is **Insufficient Dat
 
 ### Worked example
 
-Consider one unresolved issue: a highest-priority Bug that is overdue and has an unresolved blocker. Its risk is `5 + 30 + 15 + 20 = 70`, so it is **Critical**. With this as the only issue, average risk, unresolved rate and critical rate are all 70, 1 and 1 respectively; high rate is 0. The readiness penalty is `70 × 0.4 + 1 × 30 + 1 × 30 + 0 × 15 = 88`, giving readiness `100 − 88 = 12/100` (**Not Ready**; “Release not recommended”).
+Consider one unresolved issue: a highest-priority Bug that is overdue and has an unresolved blocker. Its risk is `5 + 30 + 15 + 20 = 70`, so it is **Critical**. With this as the only issue, average risk is 70, the unresolved rate and critical rate are both 1, and the high rate is 0. The readiness penalty is `70 × 0.4 + 1 × 30 + 1 × 30 + 0 × 15 = 88`, giving readiness `100 − 88 = 12/100` (**Not Ready**; “Release not recommended”).
 
 ### How blocking is decided
 
@@ -158,14 +158,16 @@ A possible research path is to build a labelled dataset from public Jira data, t
 
 ### Install and run
 
-Run these commands from the repository root (the directory containing `manifest.yml`):
+Clone the repository, then run the remaining commands from its root (the directory containing `manifest.yml`):
 
 ```bash
+git clone https://github.com/SiddharthChitrala/ReleaseGuard-AI.git
+cd ReleaseGuard-AI
 npm ci
 forge login
 ```
 
-This repository already declares a Forge app identity in `manifest.yml`; this README intentionally does not publish its ID. Confirm that the identity is the app you intend to deploy. If this is a copied project that needs its own Forge app identity, use the Forge CLI's `forge register` flow. Registration creates a new app identity and updates `manifest.yml`; do not re-register an app that is already deployed or has data, storage or environment configuration you need to keep, because a new identity is disconnected from those existing resources.
+This repository already declares a Forge app identity in `manifest.yml`. Confirm that the identity is the app you intend to deploy. If this is a copied project that needs its own Forge app identity, use the Forge CLI's `forge register` flow. Registration creates a new app identity and updates `manifest.yml`; do not re-register an app that is already deployed or has data, storage or environment configuration you need to keep, because a new identity is disconnected from those existing resources.
 
 Deploy to the development environment and install it on a Jira site:
 
@@ -219,7 +221,6 @@ The following screenshots show the app in Jira, including its project overview, 
 
 - Validate and tune the rule-based weights against labelled release outcomes.
 - Explore the future modelling and evaluation work described above, without removing the need for human review.
-- Add representative dashboard and report screenshots and a short demonstration video.
 
 ## Licence
 
